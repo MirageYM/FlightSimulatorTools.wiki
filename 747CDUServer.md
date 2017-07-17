@@ -1,9 +1,20 @@
 # 747CDUServer
-
-
 -----
 ## Quick Manual
 
+## サーバーのインストール
+CDUServer.exeをP3Dv4を動作させるPCに置いて下さい。
+
+## クライアントのインストール
+747CDUClient.exeと747 CDU.pngを同じ場所においてください。
+
+## 使い方
+1. P3Dを実行してください
+2. CDUServer.exeを同じマシンで実行してください
+3. 747CDUClient.exeを実行します。
+4. 右クリックメニューからSettingを開き、P3DとCDUSeverが動作しているマシンのIPアドレスを設定してください。
+
+-----
 ## Server Installation
 Place the CDUServer.exe to your P3Dv4 working machine.
 
