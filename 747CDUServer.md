@@ -2,7 +2,7 @@
 ## Quick Manual
 
 -----
-##ダウンロード
+## ダウンロード
 https://github.com/MirageYM/FlightSimulatorTools/releases
 
 ## サーバーのインストール
@@ -18,7 +18,7 @@ CDUServer.exeをP3Dv4を動作させるPCに置いて下さい。
 4. 右クリックメニューからSettingを開き、P3DとCDUSeverが動作しているマシンのIPアドレスを設定してください。
 
 -----
-##Download
+## Download
 https://github.com/MirageYM/FlightSimulatorTools/releases
 
 ## Server Installation
