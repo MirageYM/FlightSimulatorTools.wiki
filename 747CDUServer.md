@@ -1,4 +1,6 @@
 # 747CDUServer
+CDU Server-Client software for PMDG 747 V3/Prepar3D V4.
+
 ## Quick Manual
 
 -----
