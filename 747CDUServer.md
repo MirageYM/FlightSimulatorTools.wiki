@@ -1,7 +1,7 @@
 # 747CDUServer
------
 ## Quick Manual
 
+-----
 ## サーバーのインストール
 CDUServer.exeをP3Dv4を動作させるPCに置いて下さい。
 
